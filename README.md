@@ -16,3 +16,4 @@ made a play by play shot & xG event filter
 made a reusable Hockey Analytics Function(P/GP, Goals Above Expected, and Game Summary)
 
 
+![Anaheim Ducks Top 8 Point Leaders](ducks_top8_points.png)
