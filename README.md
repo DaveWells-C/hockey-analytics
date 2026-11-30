@@ -7,3 +7,12 @@ Using season skater data from MoneyPuck, this analysis filters for Anaheim Ducks
 
 ### Goals Above Expected (Actual Goals − xG)
 ![Anaheim Ducks Goals Above Expected](ducks_goals_above_expected.png)
+
+
+
+Finished a Week 1 of learning hockey analytics
+learned to: Create variables, lists, loops and dictionaries
+made a play by play shot & xG event filter
+made a reusable Hockey Analytics Function(P/GP, Goals Above Expected, and Game Summary)
+
+
